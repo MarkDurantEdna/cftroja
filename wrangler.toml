@@ -1,0 +1,11 @@
+name = "weathered-heart-c2e7"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[placement]
+mode = "smart"
+
+[[routes]]
+pattern = "mytrojan.mainhost.web.id/*"
+zone_name = "mainhost.web.id"
